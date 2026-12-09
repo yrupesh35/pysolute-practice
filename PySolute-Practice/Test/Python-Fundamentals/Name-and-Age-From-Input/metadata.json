@@ -1,0 +1,11 @@
+{
+  "question_id": "py-variables-name-and-age-from-input",
+  "title": "Name and age from input",
+  "topic": "Variables and data types",
+  "stage": "Python fundamentals",
+  "difficulty": "Beginner",
+  "type": "coding",
+  "python_version": "3.14.10",
+  "solved_at": "2026-12-09T16:05:10",
+  "generator": "PySolute"
+}
