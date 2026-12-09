@@ -1,0 +1,11 @@
+{
+  "question_id": "py-variables-change-a-variable-s-value",
+  "title": "Change a variable's value",
+  "topic": "Variables and data types",
+  "stage": "Python fundamentals",
+  "difficulty": "Beginner",
+  "type": "coding",
+  "python_version": "3.14.10",
+  "solved_at": "2026-12-09T15:32:48",
+  "generator": "PySolute"
+}
