@@ -1,0 +1,11 @@
+{
+  "question_id": "py-variables-celsius-to-fahrenheit",
+  "title": "Celsius to Fahrenheit",
+  "topic": "Variables and data types",
+  "stage": "Python fundamentals",
+  "difficulty": "Beginner",
+  "type": "coding",
+  "python_version": "3.14.10",
+  "solved_at": "2026-12-10T14:13:38",
+  "generator": "PySolute"
+}
