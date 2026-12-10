@@ -1,0 +1,11 @@
+{
+  "question_id": "swap-values",
+  "title": "Swap two values",
+  "topic": "Variables and data types",
+  "stage": "Python fundamentals",
+  "difficulty": "Beginner",
+  "type": "coding",
+  "python_version": "3.14.10",
+  "solved_at": "2026-12-10T12:14:10",
+  "generator": "PySolute"
+}
