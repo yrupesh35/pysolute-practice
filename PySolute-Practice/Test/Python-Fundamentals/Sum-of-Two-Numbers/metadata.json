@@ -1,0 +1,11 @@
+{
+  "question_id": "py-variables-sum-of-two-numbers",
+  "title": "Sum of two numbers",
+  "topic": "Variables and data types",
+  "stage": "Python fundamentals",
+  "difficulty": "Beginner",
+  "type": "coding",
+  "python_version": "3.14.10",
+  "solved_at": "2026-12-10T12:28:31",
+  "generator": "PySolute"
+}
